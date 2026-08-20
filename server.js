@@ -49,7 +49,7 @@ app.post(`/api/calculate`, (req, res) => {
 
     // Validation
 
-    if (!num1 || !num2 || !operator) {
+    if (num1 === undefined || num2 === undefined || !operator) {
         return res.status(400).json({
             error: 'Missing required fields: num1, num2, operator'
         })

@@ -29,7 +29,7 @@ class Calculator {
          */
 
         document.querySelectorAll('[data-operator]').forEach(button => {
-            button.addEventListener('click', () => this.chooseOperator(button.dataset.number))
+            button.addEventListener('click', () => this.chooseOperator(button.dataset.operator))
         })
 
         /**
