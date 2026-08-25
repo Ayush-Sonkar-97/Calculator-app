@@ -1,0 +1,77 @@
+body {
+    font-family:'Courier New', Courier, monospace;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.calculator-container {
+    width: 100%;
+    max-width: 360px;
+}
+
+.calculator {
+    background: black;
+    border-radius: 24px;
+    overflow: hidden;
+}
+
+.display {
+    background: rgb(165, 163, 163);
+    color: white;
+    padding: 30px 24px;
+    text-align: right;
+}
+
+.previous-operand {
+    font-size: 18px;
+    min-height: 24px;
+    margin-bottom: 8px;
+    word-break: break-all;
+}
+
+.current-operand {
+    font-size: 48px;
+    font-weight: 300;
+    word-break: break-all;
+    line-height: 1.2;
+}
+
+.buttons {
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    gap: 12px;
+    padding: 24px;
+}
+
+.btn {
+    border: none;
+    border-radius: 16px;
+    font-size: 24px;
+    font-weight: 500;
+    padding: 10px;
+    cursor: pointer;
+    transition: all 0.15s ease;
+    user-select: none;
+}
+
+.btn:active {
+    transform: scale(0.95);
+}
+
+.btn:focus-visible {
+    outline: 3px solid rgb(61, 61, 155);
+    outline-offset: 2px;
+}
+
+.status {
+    text-align: center;
+    margin-top: 16px;
+    font-size: 14px;
+}
+
+.status.error {
+    color: rgb(202, 0, 0)
+}
